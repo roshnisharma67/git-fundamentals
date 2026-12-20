@@ -2,3 +2,5 @@ this is my 1st git text file
 now wants this file should managed by git
 
 my 2nd commit
+
+my 3rd commit
