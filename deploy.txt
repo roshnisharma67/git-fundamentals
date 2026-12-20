@@ -1,0 +1,2 @@
+do the same task as git status/add/commit do , to wite content and generate hash by (git blog)   
+
